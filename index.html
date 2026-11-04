@@ -1,0 +1,461 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Black Friday Loura Coiffeur · Condições exclusivas</title>
+  <meta name="description" content="Black Friday Loura Coiffeur Beauty Concept: condições exclusivas para quem chama no WhatsApp. Garanta seu horário, vagas limitadas.">
+  <meta name="theme-color" content="#FDD5E0">
+
+  <!-- Open Graph (prévia do link no Instagram/WhatsApp/Facebook)
+       >>> TROCAR: depois de publicar, coloque o endereço completo do site em og:url e og:image
+       (o Facebook exige URL absoluta, ex.: https://loura-blackfriday.netlify.app/logo.png) -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Black Friday Loura Coiffeur · Condições exclusivas">
+  <meta property="og:description" content="Condições exclusivas de Black Friday para quem chama no nosso WhatsApp. Vagas limitadas.">
+  <meta property="og:url" content="https://[SEU-DOMINIO]/">
+  <meta property="og:image" content="https://[SEU-DOMINIO]/logo.png">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="600">
+  <meta property="og:image:alt" content="Logo Loura Coiffeur Beauty Concept">
+  <link rel="icon" href="logo.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="logo.png">
+
+  <!-- ============================================================
+       META PIXEL (desativado)
+       1. No Gerenciador de Eventos, copie o ID do seu Pixel.
+       2. Apague as linhas "<!- -" e "- ->" que envolvem o bloco abaixo
+          (ou seja, remova o comentário) e troque SEU_PIXEL_ID pelo ID.
+       3. No bloco CONFIG (mais abaixo), mude pixelAtivo para true.
+       ============================================================ -->
+  <!--
+  <script>
+    !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+    n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+    document,'script','https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', 'SEU_PIXEL_ID');
+    fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt=""
+    src="https://www.facebook.com/tr?id=SEU_PIXEL_ID&ev=PageView&noscript=1"></noscript>
+  -->
+
+  <style>
+    :root{
+      --rosa:#FDD5E0;          /* mesmo rosa do fundo da logo */
+      --rosa-claro:#FFE6EE;
+      --rosa-escuro:#8E2C55;   /* destaque (contraste 6:1 sobre o rosa) */
+      --preto:#141012;
+      --texto:#2A2125;
+      --texto-suave:#5A4650;
+      --branco:#FFFFFF;
+      --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --sans:"Jost", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      background:var(--rosa);
+      color:var(--texto);
+      font-family:var(--sans);
+      font-weight:300;
+      line-height:1.55;
+      min-height:100vh;
+      -webkit-font-smoothing:antialiased;
+      overflow-x:hidden;
+    }
+    img{display:block;max-width:100%;height:auto}
+
+    .wrap{
+      width:100%;
+      max-width:560px;
+      margin:0 auto;
+      padding:0 22px;
+      text-align:center;
+    }
+
+    /* ---------- HERO (1ª dobra) ---------- */
+    .hero{
+      padding:28px 0 44px;
+    }
+    @media (min-width:768px){
+      .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:32px 0 48px}
+    }
+    .logo{
+      width:min(46vw, 190px);
+      margin:0 auto 14px;
+    }
+    .selo{
+      display:inline-block;
+      margin:0 auto 14px;
+      padding:6px 16px;
+      border:1px solid var(--rosa-escuro);
+      border-radius:999px;
+      color:var(--rosa-escuro);
+      font-size:.72rem;
+      font-weight:500;
+      letter-spacing:.24em;
+      text-transform:uppercase;
+    }
+    h1{
+      font-family:var(--serif);
+      font-weight:500;
+      color:var(--preto);
+      line-height:.95;
+      margin-bottom:16px;
+    }
+    h1 .bf{
+      display:block;
+      font-size:clamp(3rem, 15vw, 5.6rem);
+      letter-spacing:.02em;
+      text-transform:uppercase;
+    }
+    h1 .marca{
+      display:block;
+      margin-top:12px;
+      font-family:var(--sans);
+      font-weight:400;
+      font-size:clamp(.82rem, 3.6vw, 1.05rem);
+      letter-spacing:.42em;
+      padding-left:.42em; /* compensa o espaçamento para centralizar */
+      text-transform:uppercase;
+    }
+    .linha{
+      width:44px;height:1px;background:var(--preto);opacity:.5;
+      margin:0 auto 16px;
+    }
+    .sub{
+      font-size:clamp(1rem, 4.2vw, 1.15rem);
+      color:var(--texto);
+      max-width:30em;
+      margin:0 auto 24px;
+      text-wrap:balance;
+    }
+    .sub strong{font-weight:500;color:var(--preto)}
+
+    /* ---------- BOTÃO ---------- */
+    .btn{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:12px;
+      width:100%;
+      max-width:440px;
+      min-height:64px;
+      margin:0 auto;
+      padding:14px 22px;
+      background:var(--preto);
+      color:var(--branco);
+      border-radius:999px;
+      text-decoration:none;
+      font-family:var(--sans);
+      font-weight:500;
+      font-size:.92rem;
+      line-height:1.3;
+      letter-spacing:.08em;
+      text-transform:uppercase;
+      box-shadow:0 10px 28px -12px rgba(20,16,18,.55);
+      transition:transform .15s ease, background .2s ease;
+      -webkit-tap-highlight-color:transparent;
+    }
+    .btn:hover{background:#000;transform:translateY(-1px)}
+    .btn:active{transform:scale(.98)}
+    .btn:focus-visible{outline:3px solid var(--rosa-escuro);outline-offset:3px}
+    .btn svg{width:24px;height:24px;flex:0 0 24px;fill:currentColor}
+    .btn span{text-wrap:balance}
+    .btn.pulse{animation:pulse 2.4s ease-out infinite}
+    @keyframes pulse{
+      0%{box-shadow:0 0 0 0 rgba(20,16,18,.35), 0 10px 28px -12px rgba(20,16,18,.55)}
+      70%{box-shadow:0 0 0 14px rgba(20,16,18,0), 0 10px 28px -12px rgba(20,16,18,.55)}
+      100%{box-shadow:0 0 0 0 rgba(20,16,18,0), 0 10px 28px -12px rgba(20,16,18,.55)}
+    }
+    .micro{
+      margin-top:14px;
+      font-size:.8rem;
+      color:var(--texto-suave);
+      letter-spacing:.04em;
+    }
+
+    /* ---------- OFERTAS (opcional) ---------- */
+    .ofertas{list-style:none;display:grid;gap:10px;margin:0 auto 28px;max-width:440px}
+    .ofertas li{
+      background:var(--rosa-claro);
+      border:1px solid rgba(142,44,85,.18);
+      border-radius:14px;
+      padding:14px 16px;
+      font-size:.98rem;
+      color:var(--preto);
+    }
+
+    /* ---------- COMO FUNCIONA ---------- */
+    .bloco{padding:40px 0 48px;border-top:1px solid rgba(20,16,18,.12)}
+    h2{
+      font-family:var(--serif);
+      font-weight:500;
+      font-size:clamp(1.9rem, 8vw, 2.4rem);
+      color:var(--preto);
+      line-height:1.1;
+      margin-bottom:22px;
+    }
+    .passos{list-style:none;display:grid;gap:14px;margin:0 auto 30px;max-width:400px;text-align:left}
+    .passos li{display:flex;gap:14px;align-items:baseline;font-size:1rem}
+    .passos span{
+      flex:0 0 auto;
+      font-family:var(--serif);
+      font-size:1.5rem;
+      line-height:1;
+      font-variant-numeric:lining-nums;
+      color:var(--rosa-escuro);
+      min-width:1.1em;
+    }
+
+    /* ---------- RODAPÉ ---------- */
+    footer{
+      padding:28px 0 36px;
+      font-size:.78rem;
+      color:var(--texto-suave);
+      letter-spacing:.06em;
+      border-top:1px solid rgba(20,16,18,.12);
+    }
+    footer .nome{
+      display:block;
+      font-weight:400;
+      letter-spacing:.32em;
+      text-transform:uppercase;
+      color:var(--preto);
+      margin-bottom:6px;
+    }
+
+    /* ---------- BOTÃO FIXO (somente celular) ---------- */
+    .sticky{
+      position:fixed;left:0;right:0;bottom:0;z-index:20;
+      padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+      background:linear-gradient(to top, var(--rosa) 70%, rgba(253,213,224,0));
+      transform:translateY(110%);
+      transition:transform .3s ease;
+    }
+    .sticky.on{transform:none}
+    .sticky .btn{min-height:58px;font-size:.84rem}
+    body.tem-sticky{padding-bottom:84px}
+    @media (min-width:768px){
+      .sticky{display:none}
+      body.tem-sticky{padding-bottom:0}
+    }
+
+    /* ---------- AVISO DE CONFIGURAÇÃO (some sozinho quando tudo estiver preenchido) ---------- */
+    .aviso{
+      background:#7A1030;color:#fff;font-size:.78rem;line-height:1.4;
+      padding:8px 16px;text-align:center;font-weight:400;
+    }
+
+    /* ---------- ANIMAÇÕES SUTIS ---------- */
+    .fade{opacity:0;transform:translateY(8px);animation:fade .7s ease forwards}
+    .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.45s}
+    @keyframes fade{to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion:reduce){
+      .fade{opacity:1;transform:none;animation:none}
+      .btn.pulse{animation:none}
+      .sticky{transition:none}
+    }
+
+    /* desktop: um pouco mais de respiro */
+    @media (min-width:768px){
+      .logo{width:210px}
+      .btn{font-size:1rem;max-width:560px}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="aviso" id="aviso" hidden></div>
+
+  <main>
+    <!-- ===================== 1ª DOBRA ===================== -->
+    <section class="hero">
+      <div class="wrap">
+        <img class="logo fade d1" src="logo.png" width="600" height="600"
+             alt="Loura Coiffeur Beauty Concept — monograma L com tesoura" fetchpriority="high">
+
+        <span class="selo fade d2">Condições exclusivas</span>
+
+        <h1 class="fade d3">
+          <span class="bf">Black Friday</span>
+          <span class="marca">Loura Coiffeur</span>
+        </h1>
+
+        <div class="linha fade d3" aria-hidden="true"></div>
+
+        <p class="sub fade d4">
+          Condições especiais de Black Friday, liberadas <strong>só para quem chama no nosso WhatsApp</strong>.
+          Garanta seu horário enquanto há vagas.
+        </p>
+
+        <div class="fade d5">
+          <a class="btn pulse js-wa" id="cta-principal" href="https://wa.me/" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            <span>Clique aqui para receber as promoções</span>
+          </a>
+          <p class="micro">Atendimento direto pelo WhatsApp · Vagas limitadas</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== ABAIXO DA DOBRA ===================== -->
+    <section class="bloco">
+      <div class="wrap">
+
+        <!-- ============================================================
+             >>> OFERTAS (opcional) — só use se tiver ofertas REAIS e confirmadas.
+             Para ativar: apague as linhas "<!- -" e "- ->" ao redor da lista
+             e troque os 3 textos. Não publique preço que o salão não confirmou.
+             ============================================================ -->
+        <!--
+        <h2>Ofertas da Black Friday</h2>
+        <ul class="ofertas">
+          <li>[OFERTA 1 — ex.: Escova + hidratação por R$ XX]</li>
+          <li>[OFERTA 2]</li>
+          <li>[OFERTA 3]</li>
+        </ul>
+        -->
+
+        <h2>Como funciona</h2>
+        <ol class="passos">
+          <li><span>1</span>Toque no botão abaixo e o WhatsApp do salão abre na hora.</li>
+          <li><span>2</span>Envie a mensagem que já vai pronta.</li>
+          <li><span>3</span>Receba as condições exclusivas e escolha seu horário.</li>
+        </ol>
+
+        <a class="btn js-wa" id="cta-secundario" href="https://wa.me/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>Clique aqui para receber as promoções</span>
+        </a>
+        <p class="micro">Atendimento direto pelo WhatsApp · Vagas limitadas</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span class="nome">Loura Coiffeur Beauty Concept</span>
+      <span id="rodape-ig"></span><span id="rodape-sep"> · </span><span id="rodape-cidade"></span>
+    </div>
+  </footer>
+
+  <!-- Botão fixo no rodapé (aparece no celular quando o botão principal sai da tela) -->
+  <div class="sticky" id="sticky" aria-hidden="true">
+    <a class="btn js-wa" id="cta-fixo" href="https://wa.me/" target="_blank" rel="noopener" tabindex="-1">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      <span>Receber as promoções</span>
+    </a>
+  </div>
+
+  <script>
+    /* ================================================================
+       CONFIG — TUDO O QUE VOCÊ PRECISA TROCAR ESTÁ AQUI
+       ================================================================ */
+    var CONFIG = {
+      // >>> TROCAR: WhatsApp do salão — só números, com DDI 55 + DDD + número.
+      //     Ex.: "5585999999999"
+      whatsapp: "5588999766053",
+
+      // >>> TROCAR: @ do Instagram (aparece só como texto no rodapé, sem link).
+      instagram: "@louracoiffeur",
+
+      // >>> TROCAR: cidade/bairro. Deixe "" (vazio) para não exibir.
+      cidade: "",
+
+      // Mensagem que já vai escrita no WhatsApp.
+      mensagem: "Olá! Vim pelo Instagram e quero receber as promoções da Black Friday da Loura Coiffeur 💗",
+
+      // true = acrescenta no fim da mensagem a origem do anúncio (utm_campaign/utm_content),
+      // útil para o salão saber de qual anúncio a cliente veio. false = mensagem limpa.
+      origemNaMensagem: false,
+
+      // Meta Pixel: mude para true DEPOIS de ativar o código do Pixel no <head>.
+      pixelAtivo: false,
+      // Evento disparado no clique: "Contact" ou "Lead".
+      pixelEvento: "Contact"
+    };
+
+    (function () {
+      var PLACEHOLDER = /\[|\]/;
+      var numero = String(CONFIG.whatsapp).replace(/\D/g, "");
+      var numeroOk = !PLACEHOLDER.test(CONFIG.whatsapp) && numero.length >= 12;
+
+      /* --- UTMs recebidas na URL da página (ex.: ?utm_source=instagram&utm_campaign=bf) --- */
+      var qs = new URLSearchParams(location.search);
+      var CHAVES = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"];
+      var utms = {};
+      CHAVES.forEach(function (k) { var v = qs.get(k); if (v) utms[k] = v.slice(0, 120); });
+
+      /* --- Monta o link do WhatsApp --- */
+      var texto = CONFIG.mensagem;
+      if (CONFIG.origemNaMensagem && (utms.utm_campaign || utms.utm_content)) {
+        texto += "\n\n(origem: " + [utms.utm_campaign, utms.utm_content].filter(Boolean).join(" / ") + ")";
+      }
+      var link = "https://wa.me/" + (numeroOk ? numero : "55NUMERO") + "?text=" + encodeURIComponent(texto);
+      // Repassa as UTMs também no link (o WhatsApp ignora, mas ficam registradas em ferramentas de clique/redirect)
+      Object.keys(utms).forEach(function (k) { link += "&" + k + "=" + encodeURIComponent(utms[k]); });
+
+      document.querySelectorAll(".js-wa").forEach(function (a) {
+        a.href = link;
+        a.addEventListener("click", function () {
+          if (CONFIG.pixelAtivo && typeof window.fbq === "function") {
+            var dados = { content_name: "Black Friday Loura Coiffeur", content_category: "WhatsApp", botao: a.id };
+            Object.keys(utms).forEach(function (k) { dados[k] = utms[k]; });
+            window.fbq("track", CONFIG.pixelEvento, dados);
+          }
+        });
+      });
+
+      /* --- Rodapé --- */
+      var ig = document.getElementById("rodape-ig");
+      var cid = document.getElementById("rodape-cidade");
+      ig.textContent = CONFIG.instagram || "";
+      cid.textContent = CONFIG.cidade || "";
+      if (!CONFIG.instagram || !CONFIG.cidade) document.getElementById("rodape-sep").hidden = true;
+
+      /* --- Aviso visível enquanto houver dado não preenchido --- */
+      var faltando = [];
+      if (!numeroOk) faltando.push("WhatsApp");
+      if (PLACEHOLDER.test(CONFIG.instagram)) faltando.push("Instagram");
+      if (PLACEHOLDER.test(CONFIG.cidade)) faltando.push("cidade");
+      if (faltando.length) {
+        var av = document.getElementById("aviso");
+        av.textContent = "⚠ Página em configuração: preencha " + faltando.join(", ") + " no bloco CONFIG do index.html.";
+        av.hidden = false;
+      }
+
+      /* --- Botão fixo no celular: aparece quando o botão principal sai da tela --- */
+      var sticky = document.getElementById("sticky");
+      var principal = document.getElementById("cta-principal");
+      var secundario = document.getElementById("cta-secundario");
+      if ("IntersectionObserver" in window && sticky) {
+        document.body.classList.add("tem-sticky");
+        // Aparece quando o botão principal sai da tela; some quando o 2º botão
+        // está ao menos metade visível (para não ficarem dois botões iguais empilhados).
+        var principalVisivel = true, secundarioVisivel = false;
+        var atualizar = function () {
+          var mostrar = !principalVisivel && !secundarioVisivel;
+          sticky.classList.toggle("on", mostrar);
+          sticky.setAttribute("aria-hidden", mostrar ? "false" : "true");
+          sticky.querySelector("a").tabIndex = mostrar ? 0 : -1;
+        };
+        new IntersectionObserver(function (en) {
+          principalVisivel = en[0].isIntersecting; atualizar();
+        }).observe(principal);
+        new IntersectionObserver(function (en) {
+          secundarioVisivel = en[0].intersectionRatio >= 0.5; atualizar();
+        }, { threshold: [0, 0.5, 1] }).observe(secundario);
+      }
+    })();
+  </script>
+</body>
+</html>
