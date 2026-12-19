@@ -3,27 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Black Friday Loura Coiffeur · Condições exclusivas</title>
-  <meta name="description" content="Black Friday Loura Coiffeur Beauty Concept: condições exclusivas para quem chama no WhatsApp. Garanta seu horário, vagas limitadas.">
-  <meta name="theme-color" content="#FDD5E0">
+  <title>Natal Loura Coiffeur · Agende seu horário de fim de ano</title>
+  <meta name="description" content="Seu cabelo pronto para o Natal e o Ano-Novo. Agende seu horário na Loura Coiffeur direto pelo WhatsApp. Vagas limitadas.">
+  <meta name="theme-color" content="#4B0B1D">
 
   <!-- Open Graph (prévia do link no Instagram/WhatsApp/Facebook)
-       >>> TROCAR: depois de publicar, coloque o endereço completo do site em og:url e og:image
-       (o Facebook exige URL absoluta, ex.: https://loura-blackfriday.netlify.app/logo.png) -->
+       >>> Se mudar o endereço do site, troque também em og:url e og:image
+       (o Facebook exige URL absoluta, ex.: https://seu-site.vercel.app/og-natal.jpg) -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:title" content="Black Friday Loura Coiffeur · Condições exclusivas">
-  <meta property="og:description" content="Condições exclusivas de Black Friday para quem chama no nosso WhatsApp. Vagas limitadas.">
-  <meta property="og:url" content="https://[SEU-DOMINIO]/">
-  <meta property="og:image" content="https://[SEU-DOMINIO]/logo.png">
-  <meta property="og:image:width" content="600">
-  <meta property="og:image:height" content="600">
-  <meta property="og:image:alt" content="Logo Loura Coiffeur Beauty Concept">
+  <meta property="og:title" content="Natal Loura Coiffeur · Agende seu horário de fim de ano">
+  <meta property="og:description" content="Seu cabelo pronto para o Natal e o Ano-Novo. Agende seu horário direto pelo WhatsApp.">
+  <meta property="og:url" content="https://lp-black-friday-loura.vercel.app/">
+  <meta property="og:image" content="https://lp-black-friday-loura.vercel.app/og-natal.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Logo Loura Coiffeur Beauty Concept em uma bola de Natal rosa">
   <link rel="icon" href="logo.png" type="image/png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Belleza&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="logo.png">
 
   <!-- ============================================================
@@ -49,258 +49,304 @@
 
   <style>
     :root{
-      --rosa:#FDD5E0;          /* mesmo rosa do fundo da logo */
-      --rosa-claro:#FFE6EE;
-      --rosa-escuro:#8E2C55;   /* destaque (contraste 6:1 sobre o rosa) */
-      --preto:#141012;
-      --texto:#2A2125;
-      --texto-suave:#5A4650;
-      --branco:#FFFFFF;
-      --serif:"Cormorant Garamond", Georgia, "Times New Roman", serif;
+      --vinho:#4B0B1D;         /* fundo principal */
+      --vinho-fundo:#36060F;   /* sombras e rodapé */
+      --vinho-luz:#6E1530;     /* brilho atrás da bola de Natal */
+      --rosa:#FDD5E0;          /* rosa da marca (mesmo fundo da logo) */
+      --rosa-claro:#FFEAF0;
+      --vermelho:#C21A33;
+      --dourado:#EBC27A;
+      --creme:#FFF4F0;
+      --titulo:"Belleza", "Optima", "Gill Sans", sans-serif;
       --sans:"Jost", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
     }
     *{box-sizing:border-box;margin:0;padding:0}
     html{-webkit-text-size-adjust:100%}
     body{
-      background:var(--rosa);
-      color:var(--texto);
+      background:var(--vinho);
+      color:var(--creme);
       font-family:var(--sans);
-      font-weight:300;
-      line-height:1.55;
+      font-weight:400;
+      line-height:1.5;
       min-height:100vh;
       -webkit-font-smoothing:antialiased;
       overflow-x:hidden;
     }
     img{display:block;max-width:100%;height:auto}
-
-    .wrap{
-      width:100%;
-      max-width:560px;
-      margin:0 auto;
-      padding:0 22px;
-      text-align:center;
-    }
+    .wrap{width:100%;max-width:1080px;margin:0 auto;padding:0 22px}
 
     /* ---------- HERO (1ª dobra) ---------- */
     .hero{
-      padding:28px 0 44px;
+      position:relative;
+      overflow:hidden;
+      padding-bottom:52px;
+      background:radial-gradient(circle 340px at 50% 190px, var(--vinho-luz), transparent);
     }
-    @media (min-width:768px){
-      .hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:32px 0 48px}
+    .hero .wrap{position:relative;text-align:center}
+
+    /* Guirlanda: módulos de 390px repetidos e centralizados */
+    .guirlanda{
+      position:absolute;top:0;left:50%;z-index:2;
+      width:3510px;height:130px;margin-left:-1755px;
+      overflow:visible;pointer-events:none;
+      transform:scale(.8);transform-origin:50% 0;
     }
-    .logo{
-      width:min(46vw, 190px);
-      margin:0 auto 14px;
+    .luz{animation:piscar 3.6s ease-in-out infinite}
+    .luz:nth-of-type(3n+1){animation-delay:-1.2s}
+    .luz:nth-of-type(3n+2){animation-delay:-2.4s}
+    @keyframes piscar{0%,100%{opacity:1}50%{opacity:.35}}
+
+    /* Bolas de Natal */
+    .enfeites{position:relative;height:276px;z-index:1}
+    .bola{
+      position:absolute;top:0;
+      transform-origin:50% 0;
+      animation:balanco 6s ease-in-out infinite alternate;
     }
+    @keyframes balanco{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+    .fio{display:block;width:1px;margin:0 auto;background:var(--dourado);opacity:.75}
+    .tampa{
+      display:block;width:24px;height:13px;margin:0 auto -3px;position:relative;
+      border-radius:3px 3px 1px 1px;
+      background:linear-gradient(90deg,#A97B35,#F7DFA8 45%,#B98A41);
+    }
+    .tampa::before{
+      content:"";position:absolute;left:50%;top:-9px;width:11px;height:11px;margin-left:-5.5px;
+      border:1.5px solid var(--dourado);border-radius:50%;
+    }
+    .esfera{
+      position:relative;display:block;border-radius:50%;overflow:hidden;
+      box-shadow:0 18px 34px -14px rgba(20,0,6,.75);
+    }
+    .esfera::after{ /* volume da esfera, sem cobrir a logo */
+      content:"";position:absolute;inset:0;border-radius:50%;
+      background:
+        radial-gradient(ellipse 17% 10% at 27% 17%, rgba(255,255,255,.85), transparent),
+        radial-gradient(circle at 40% 34%, transparent 56%, rgba(150,22,62,.36) 100%);
+    }
+    .b-logo{left:50%;margin-left:-90px;width:180px}
+    .b-logo .fio{height:76px}
+    .b-logo .esfera{width:180px;height:180px;background:var(--rosa)}
+    .b-logo .esfera::after{ /* brilho só na borda, para não apagar o texto da logo */
+      background:radial-gradient(circle at 42% 38%, transparent 56%, rgba(150,22,62,.34) 100%);
+      box-shadow:inset 5px 7px 9px -5px #fff;
+    }
+    .b-verm{left:2%;width:58px;animation-duration:4.6s;animation-delay:-2s}
+    .b-verm .fio{height:104px}
+    .b-verm .esfera{width:58px;height:58px;background:radial-gradient(circle at 34% 28%, #DE3A52, var(--vermelho) 48%, #A01329)}
+    .b-ouro{right:1%;width:46px;animation-duration:5.2s;animation-delay:-3s}
+    .b-ouro .fio{height:146px}
+    .b-ouro .esfera{width:46px;height:46px;background:radial-gradient(circle at 34% 28%, #F0CB83, #D9A650 48%, #B98237)}
+    .b-verm .tampa,.b-ouro .tampa{width:14px;height:8px;margin-bottom:-2px}
+    .b-verm .tampa::before,.b-ouro .tampa::before{width:8px;height:8px;top:-7px;margin-left:-4px}
+
     .selo{
-      display:inline-block;
-      margin:0 auto 14px;
-      padding:6px 16px;
-      border:1px solid var(--rosa-escuro);
-      border-radius:999px;
-      color:var(--rosa-escuro);
-      font-size:.72rem;
+      color:var(--dourado);
+      font-size:.95rem;
       font-weight:500;
-      letter-spacing:.24em;
-      text-transform:uppercase;
+      letter-spacing:.03em;
+      margin-bottom:8px;
     }
+    h1,h2,.festas{font-family:var(--titulo);font-weight:400;text-wrap:balance}
     h1{
-      font-family:var(--serif);
-      font-weight:500;
-      color:var(--preto);
-      line-height:.95;
-      margin-bottom:16px;
-    }
-    h1 .bf{
-      display:block;
-      font-size:clamp(3rem, 15vw, 5.6rem);
-      letter-spacing:.02em;
-      text-transform:uppercase;
-    }
-    h1 .marca{
-      display:block;
-      margin-top:12px;
-      font-family:var(--sans);
-      font-weight:400;
-      font-size:clamp(.82rem, 3.6vw, 1.05rem);
-      letter-spacing:.42em;
-      padding-left:.42em; /* compensa o espaçamento para centralizar */
-      text-transform:uppercase;
-    }
-    .linha{
-      width:44px;height:1px;background:var(--preto);opacity:.5;
-      margin:0 auto 16px;
+      font-size:clamp(2.35rem, 10.6vw, 2.9rem);
+      line-height:1.04;
+      margin-bottom:14px;
     }
     .sub{
-      font-size:clamp(1rem, 4.2vw, 1.15rem);
-      color:var(--texto);
-      max-width:30em;
-      margin:0 auto 24px;
+      font-size:1.06rem;
+      max-width:31em;
+      margin:0 auto 22px;
+      color:#F7DCE2;
       text-wrap:balance;
     }
-    .sub strong{font-weight:500;color:var(--preto)}
+    .sub strong{font-weight:500;color:#fff}
 
     /* ---------- BOTÃO ---------- */
     .btn{
-      display:flex;
-      align-items:center;
-      justify-content:center;
-      gap:12px;
-      width:100%;
-      max-width:440px;
-      min-height:64px;
-      margin:0 auto;
-      padding:14px 22px;
-      background:var(--preto);
-      color:var(--branco);
+      display:flex;align-items:center;justify-content:center;gap:12px;
+      width:100%;max-width:440px;min-height:72px;
+      margin:0 auto;padding:12px 18px;
       border-radius:999px;
+      background:var(--rosa);
+      color:var(--vinho-fundo);
       text-decoration:none;
-      font-family:var(--sans);
       font-weight:500;
-      font-size:.92rem;
-      line-height:1.3;
-      letter-spacing:.08em;
-      text-transform:uppercase;
-      box-shadow:0 10px 28px -12px rgba(20,16,18,.55);
+      font-size:1.08rem;
+      line-height:1.25;
+      box-shadow:0 12px 26px -12px rgba(20,0,6,.8);
       transition:transform .15s ease, background .2s ease;
       -webkit-tap-highlight-color:transparent;
     }
-    .btn:hover{background:#000;transform:translateY(-1px)}
+    .btn:hover{background:#fff;transform:translateY(-1px)}
     .btn:active{transform:scale(.98)}
-    .btn:focus-visible{outline:3px solid var(--rosa-escuro);outline-offset:3px}
-    .btn svg{width:24px;height:24px;flex:0 0 24px;fill:currentColor}
-    .btn span{text-wrap:balance}
-    .btn.pulse{animation:pulse 2.4s ease-out infinite}
+    .btn:focus-visible{outline:3px solid var(--dourado);outline-offset:3px}
+    .btn svg{width:32px;height:32px;flex:0 0 32px;fill:currentColor}
+    .btn span{font-size:.95rem;font-weight:400;text-align:left}
+    .btn b{display:block;font-size:min(5vw, 1.28rem);font-weight:600;line-height:1.2}
+    .btn.pulse{animation:pulse 2.6s ease-out infinite}
     @keyframes pulse{
-      0%{box-shadow:0 0 0 0 rgba(20,16,18,.35), 0 10px 28px -12px rgba(20,16,18,.55)}
-      70%{box-shadow:0 0 0 14px rgba(20,16,18,0), 0 10px 28px -12px rgba(20,16,18,.55)}
-      100%{box-shadow:0 0 0 0 rgba(20,16,18,0), 0 10px 28px -12px rgba(20,16,18,.55)}
+      0%{box-shadow:0 0 0 0 rgba(253,213,224,.45), 0 12px 26px -12px rgba(20,0,6,.8)}
+      70%,100%{box-shadow:0 0 0 14px rgba(253,213,224,0), 0 12px 26px -12px rgba(20,0,6,.8)}
     }
-    .micro{
-      margin-top:14px;
-      font-size:.8rem;
-      color:var(--texto-suave);
-      letter-spacing:.04em;
-    }
+    .micro{margin-top:13px;font-size:.88rem;color:#EFC6D0}
 
-    /* ---------- OFERTAS (opcional) ---------- */
-    .ofertas{list-style:none;display:grid;gap:10px;margin:0 auto 28px;max-width:440px}
-    .ofertas li{
-      background:var(--rosa-claro);
-      border:1px solid rgba(142,44,85,.18);
-      border-radius:14px;
-      padding:14px 16px;
-      font-size:.98rem;
-      color:var(--preto);
+    /* ---------- COMO FUNCIONA (faixa rosa com borda de renda) ---------- */
+    .bloco{
+      position:relative;
+      background:var(--rosa);
+      color:var(--vinho);
+      padding:46px 0 58px;
+      text-align:center;
     }
-
-    /* ---------- COMO FUNCIONA ---------- */
-    .bloco{padding:40px 0 48px;border-top:1px solid rgba(20,16,18,.12)}
-    h2{
-      font-family:var(--serif);
-      font-weight:500;
-      font-size:clamp(1.9rem, 8vw, 2.4rem);
-      color:var(--preto);
-      line-height:1.1;
-      margin-bottom:22px;
+    .bloco::before,.bloco::after{
+      content:"";position:absolute;left:0;right:0;height:13px;
+      background:radial-gradient(circle at 50% 0, var(--rosa) 12.5px, transparent 13px) 50% 0/26px 13px repeat-x;
     }
-    .passos{list-style:none;display:grid;gap:14px;margin:0 auto 30px;max-width:400px;text-align:left}
-    .passos li{display:flex;gap:14px;align-items:baseline;font-size:1rem}
-    .passos span{
-      flex:0 0 auto;
-      font-family:var(--serif);
-      font-size:1.5rem;
-      line-height:1;
-      font-variant-numeric:lining-nums;
-      color:var(--rosa-escuro);
-      min-width:1.1em;
+    .bloco::before{top:-12px;transform:scaleY(-1)}
+    .bloco::after{bottom:-12px}
+    h2{font-size:clamp(1.95rem, 8.4vw, 2.7rem);line-height:1.08;margin-bottom:28px}
+    .passos{list-style:none;display:grid;gap:20px;max-width:380px;margin:0 auto 34px;text-align:left}
+    .passos li{display:grid;grid-template-columns:46px 1fr;gap:16px;align-items:center}
+    .passos strong{display:block;font-weight:500;font-size:1.1rem;line-height:1.3}
+    .num{ /* número dentro de uma mini bola de Natal */
+      position:relative;width:46px;height:46px;border-radius:50%;
+      display:grid;place-items:center;
+      background:radial-gradient(circle at 32% 26%, #E4485E, var(--vermelho) 45%, #8F0F24);
+      color:#fff;font-family:var(--titulo);font-size:1.45rem;line-height:1;
     }
+    .num::before{
+      content:"";position:absolute;top:-5px;left:50%;width:13px;height:7px;margin-left:-6.5px;
+      border-radius:2px;background:linear-gradient(90deg,#A97B35,#F7DFA8 45%,#B98A41);
+    }
+    .bloco .btn{background:var(--vinho);color:#fff;box-shadow:0 14px 26px -14px rgba(75,11,29,.8)}
+    .bloco .btn:hover{background:var(--vinho-fundo)}
+    .bloco .btn:focus-visible{outline-color:var(--vermelho)}
+    .bloco .micro{color:#7A2C42}
 
     /* ---------- RODAPÉ ---------- */
-    footer{
-      padding:28px 0 36px;
-      font-size:.78rem;
-      color:var(--texto-suave);
-      letter-spacing:.06em;
-      border-top:1px solid rgba(20,16,18,.12);
-    }
-    footer .nome{
-      display:block;
-      font-weight:400;
-      letter-spacing:.32em;
-      text-transform:uppercase;
-      color:var(--preto);
-      margin-bottom:6px;
-    }
+    footer{padding:52px 0 42px;text-align:center;font-size:.95rem;color:#EFC6D0}
+    .festas{font-size:2rem;line-height:1.1;color:var(--dourado);margin-bottom:12px}
+    footer .nome{display:block;color:var(--creme)}
 
     /* ---------- BOTÃO FIXO (somente celular) ---------- */
     .sticky{
       position:fixed;left:0;right:0;bottom:0;z-index:20;
       padding:10px 16px calc(10px + env(safe-area-inset-bottom));
-      background:linear-gradient(to top, var(--rosa) 70%, rgba(253,213,224,0));
+      background:var(--vinho-fundo);
       transform:translateY(110%);
       transition:transform .3s ease;
     }
     .sticky.on{transform:none}
-    .sticky .btn{min-height:58px;font-size:.84rem}
-    body.tem-sticky{padding-bottom:84px}
-    @media (min-width:768px){
+    .sticky .btn{min-height:62px;padding:8px 18px}
+    body.tem-sticky{padding-bottom:78px}
+
+    /* ---------- AVISO DE CONFIGURAÇÃO (some sozinho quando tudo estiver preenchido) ---------- */
+    .aviso{
+      background:#fff;color:#7A1030;font-size:.85rem;line-height:1.4;
+      padding:8px 16px;text-align:center;font-weight:500;
+    }
+
+    /* telas baixas (ex.: navegador do Instagram em celular pequeno): botão sempre na 1ª dobra */
+    @media (max-width:859px) and (max-height:700px){
+      .enfeites{height:224px}
+      .b-logo{width:138px;margin-left:-69px}
+      .b-logo .fio{height:70px}
+      .b-logo .esfera{width:138px;height:138px}
+      .b-verm .fio{height:88px}
+      .b-ouro .fio{height:122px}
+    }
+    @media (max-width:359px){
+      h1{font-size:2.05rem}
+      .sub{font-size:.98rem;margin-bottom:16px}
+      .selo{font-size:.9rem}
+      .btn{padding:12px 10px;gap:10px}
+      .btn span{font-size:.88rem}
+    }
+
+    /* ---------- DESKTOP: texto à esquerda, enfeites à direita ---------- */
+    @media (min-width:860px){
+      .hero{
+        min-height:min(100svh, 860px);display:grid;align-items:center;padding-bottom:40px;
+        background:radial-gradient(circle 560px at 74% 46%, var(--vinho-luz), transparent);
+      }
+      .hero .wrap{
+        display:grid;grid-template-columns:1.12fr .88fr;gap:40px;
+        align-self:stretch;text-align:left;
+      }
+      .texto{order:-1;align-self:center;padding-top:110px}
+      .enfeites{height:auto}
+      .guirlanda{transform:none}
+      h1{font-size:clamp(3.5rem, 5.6vw, 4.7rem);line-height:1;margin-bottom:20px}
+      .selo{font-size:1.08rem;margin-bottom:12px}
+      .sub{font-size:1.22rem;margin:0 0 30px}
+      .hero .btn{margin:0}
+      .btn b{font-size:1.42rem}
+      .btn span{font-size:1.02rem}
+      .hero .micro{max-width:440px;text-align:center}
+      .b-logo{width:340px;margin-left:-170px}
+      .b-logo .fio{height:190px}
+      .b-logo .esfera{width:340px;height:340px}
+      .b-logo .tampa{width:38px;height:20px}
+      .b-logo .tampa::before{width:17px;height:17px;top:-14px;margin-left:-8.5px}
+      .b-verm{left:-3%;width:96px}
+      .b-verm .fio{height:calc(min(100svh, 860px) - 250px)}
+      .b-verm .esfera{width:96px;height:96px}
+      .b-ouro{right:-2%;width:74px}
+      .b-ouro .fio{height:132px}
+      .b-ouro .esfera{width:74px;height:74px}
+      .b-verm .tampa,.b-ouro .tampa{width:20px;height:11px}
+      .bloco{padding:68px 0 76px}
+      h2{margin-bottom:40px}
+      .passos{grid-template-columns:repeat(3,1fr);max-width:none;gap:36px;margin-bottom:46px}
+      .passos li{align-items:start}
       .sticky{display:none}
       body.tem-sticky{padding-bottom:0}
     }
 
-    /* ---------- AVISO DE CONFIGURAÇÃO (some sozinho quando tudo estiver preenchido) ---------- */
-    .aviso{
-      background:#7A1030;color:#fff;font-size:.78rem;line-height:1.4;
-      padding:8px 16px;text-align:center;font-weight:400;
-    }
-
-    /* ---------- ANIMAÇÕES SUTIS ---------- */
-    .fade{opacity:0;transform:translateY(8px);animation:fade .7s ease forwards}
-    .d1{animation-delay:.05s}.d2{animation-delay:.15s}.d3{animation-delay:.25s}.d4{animation-delay:.35s}.d5{animation-delay:.45s}
-    @keyframes fade{to{opacity:1;transform:none}}
     @media (prefers-reduced-motion:reduce){
-      .fade{opacity:1;transform:none;animation:none}
-      .btn.pulse{animation:none}
-      .sticky{transition:none}
-    }
-
-    /* desktop: um pouco mais de respiro */
-    @media (min-width:768px){
-      .logo{width:210px}
-      .btn{font-size:1rem;max-width:560px}
+      .luz,.bola,.btn.pulse{animation:none}
+      .sticky,.btn{transition:none}
     }
   </style>
 </head>
 <body>
+
+  <!-- Ícone do WhatsApp, reutilizado nos botões -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+  </svg>
 
   <div class="aviso" id="aviso" hidden></div>
 
   <main>
     <!-- ===================== 1ª DOBRA ===================== -->
     <section class="hero">
+      <svg class="guirlanda" viewBox="0 0 3510 130" aria-hidden="true">
+        <defs><radialGradient id="halo"><stop offset="0" stop-color="#FFD98A" stop-opacity=".75"/><stop offset="1" stop-color="#FFD98A" stop-opacity="0"/></radialGradient>
+        <g id="gl" fill="none" stroke-linecap="round"><path stroke="#123528" stroke-width="3.2" d="M1 11l17 -20M2 17l12 18M5 16l18 -17M5 18l9 18M7 17l11 -15M9 12l13 25M10 13l13 -20M14 17l-0 19M14 15l23 -11M16 21l14 14M18 18l22 -13M19 23l19 19M22 19l16 -15M23 18l4 19M24 21l23 -16M25 21l2 23M28 24l20 -11M29 24l6 19M31 24l20 -8M32 21l8 19M35 28l13 -20M36 22l-1 22M39 23l10 -15M40 22l10 18M41 30l23 -19M43 29l15 15M45 28l16 -14M47 31l5 21M49 32l21 -6M50 30l-1 24M52 28l20 -7M54 33l4 19M55 34l22 -8M57 35l7 28M59 35l22 -12M61 31l6 21M62 35l15 -11M64 37l3 29M65 31l15 -17M67 36l15 25M69 35l15 -13M71 35l9 19M72 33l14 -14M73 38l5 27M76 37l16 -8M77 36l16 21M78 34l26 -13M80 38l11 17M82 41l13 -20M83 42l10 23M85 43l24 -15M87 40l9 25M89 42l21 -21M91 40l13 23M92 39l19 -10M94 39l7 20M96 44l26 -12M97 42l2 29M99 45l20 -19M101 43l12 22M102 44l19 -12M105 44l13 15M107 49l15 -12M108 48l3 22M109 49l27 -9M111 45l2 18M112 49l19 -7M114 46l13 15M117 50l14 -13M118 50l11 21M120 49l20 -16M121 50l12 20M123 50l26 -14M125 52l8 28M126 53l21 -14M129 48l14 13M129 49l17 -5M131 55l8 24M134 48l17 -24M134 50l2 24M137 51l19 -15M138 56l19 16M141 52l17 -24M141 55l3 25M142 55l21 -11M146 53l6 21M147 52l9 -22M149 52l11 20M150 55l13 -15M153 54l7 20M153 52l14 -21M155 54l11 22M157 54l24 -18M159 55l11 17M160 55l18 -13M163 58l15 16M163 53l18 -19M166 59l17 12M168 56l11 -17M168 54l6 20M171 57l15 -20M173 56l17 24M174 59l20 -17M175 57l15 22M177 56l16 -22M179 60l25 14M180 55l8 -28M183 56l14 17M184 55l17 -8M185 61l16 11M187 61l16 -19M188 61l22 18M191 55l14 -18M193 60l10 22M194 55l17 -23M196 61l23 16M198 58l12 -14M199 61l13 14M201 61l16 -23M203 57l17 22M205 58l24 -13M206 57l5 20M208 60l10 -22M210 57l10 24M211 54l16 -11M214 55l22 12M215 60l11 -17M217 56l6 20M218 59l18 -17M220 55l12 24M222 53l12 -16M223 57l15 12M225 57l17 -18M226 55l9 27M229 53l19 -22M229 58l10 24M231 52l23 -18M233 57l21 18M236 59l7 -22M236 58l28 11M239 53l11 -17M239 58l22 9M242 54l13 -23M244 57l18 24M245 54l8 -18M247 53l19 8M248 57l8 -20M250 52l17 16M251 54l2 -29M254 50l23 10M255 50l8 -18M257 49l22 18M258 53l2 -25M260 51l28 11M263 51l15 -15M263 47l11 18M265 53l18 -23M267 52l15 11M268 52l15 -17M270 45l28 8M273 46l15 -16M274 49l14 24M275 50l14 -16M278 51l21 5M278 50l15 -15M280 48l13 15M282 49l9 -25M284 49l11 20M286 43l-1 -19M288 47l12 18M289 41l14 -12M290 47l14 22M293 45l13 -23M295 40l28 7M296 45l6 -26M297 39l24 11M300 40l12 -19M301 38l19 6M302 37l8 -29M304 39l19 10M305 36l9 -19M307 43l14 22M310 35l3 -20M312 35l19 19M313 35l6 -18M315 34l14 12M317 34l11 -21M317 34l19 13M319 32l8 -18M321 37l26 5M323 34l-1 -20M325 30l28 6M327 30l6 -29M329 33l15 23M330 33l10 -26M332 32l22 12M334 33l2 -22M334 33l20 13M336 31l13 -16M338 29l23 17M340 29l6 -22M341 32l16 15M343 32l6 -29M344 31l11 16M347 27l14 -22M348 28l18 15M350 27l18 -18M352 22l20 14M353 28l0 -19M355 20l23 12M357 21l2 -23M358 25l11 16M361 24l13 -21M362 20l27 10M364 24l11 -25M366 17l19 16M367 19l11 -25M368 20l25 13M371 17l14 -15M372 17l28 8M373 19l14 -20M376 20l29 7M377 14l6 -21M378 17l15 25M381 13l11 -24M383 17l24 9M385 18l6 -19M386 19l21 18M387 17l10 -19M389 14l13 24"/><path stroke="#235C45" stroke-width="2.3" d="M1 13l12 -10M2 13l5 18M5 17l9 -13M6 17l7 22M9 13l24 -5M10 16l2 17M12 16l15 -10M15 19l5 15M16 16l21 -13M17 16l3 17M19 17l17 -17M22 16l15 16M23 21l16 -13M24 20l12 20M27 24l20 -12M28 21l5 23M31 21l19 -8M32 24l15 20M35 21l17 -9M36 25l9 16M37 24l19 -13M39 24l2 21M41 29l14 -8M44 24l12 15M45 27l21 -12M48 31l10 12M49 30l19 -5M51 30l15 15M53 29l24 -4M55 31l2 15M57 29l14 -9M58 35l7 16M61 35l15 -12M62 30l6 25M65 32l13 -14M65 30l2 16M67 38l20 -10M70 38l19 17M72 38l17 -17M74 33l20 16M75 36l17 -10M77 34l13 17M79 34l16 -11M81 41l3 20M82 42l13 -16M85 43l4 18M87 40l17 -18M88 42l4 24M90 38l21 -2M92 39l15 16M93 39l16 -14M97 45l15 11M98 40l20 -15M99 44l14 16M101 44l14 -14M103 44l18 17M105 49l17 -17M107 48l10 17M109 48l21 -2M110 50l6 22M112 46l16 -13M114 46l19 15M116 48l20 -7M119 52l15 11M120 53l19 -4M123 48l15 17M123 54l10 -12M125 54l6 19M128 48l14 -4M129 50l12 9M130 49l20 -9M133 51l13 13M135 49l23 -5M137 53l12 19M139 50l11 -11M141 50l13 11M142 56l9 -11M143 52l12 16M145 52l19 -13M147 51l4 17M150 55l9 -14M152 51l13 12M153 58l15 -13M155 53l14 12M157 56l11 -12M160 57l9 15M160 58l22 -8M163 59l11 15M164 55l13 -19M167 59l16 14M169 54l11 -12M171 58l12 10M172 57l10 -13M174 56l16 10M175 58l16 -7M177 56l11 15M180 56l12 -16M181 59l14 19M182 58l23 -11M185 60l21 11M186 56l13 -8M189 55l10 10M190 61l13 -22M192 60l19 15M194 58l15 -20M195 56l14 21M198 54l13 -20M200 54l13 8M201 60l12 -11M203 57l11 23M204 57l18 -9M208 55l14 10M210 55l11 -19M211 56l13 18M212 59l7 -13M215 61l15 14M216 59l11 -20M217 54l12 14M221 55l15 -12M221 58l19 10M224 59l15 -9M226 56l12 15M227 58l10 -23M229 54l16 16M231 57l6 -16M232 54l14 4M236 52l11 -16M237 54l14 5M238 56l8 -19M240 53l13 8M243 55l9 -16M245 51l13 16M245 56l20 -13M248 54l11 11M249 49l18 -11M251 52l22 11M253 56l7 -14M256 49l11 18M257 54l8 -18M259 50l19 14M262 47l17 -14M262 51l16 3M265 48l8 -24M267 52l19 10M268 48l13 -14M271 45l14 17M273 46l9 -24M275 46l19 9M275 46l12 -17M278 49l15 8M279 46l14 -10M282 43l24 4M284 44l14 -10M285 48l16 3M288 44l12 -9M289 46l20 16M290 41l10 -11M293 41l13 13M295 46l13 -14M295 42l15 6M299 45l3 -23M300 45l17 15M302 42l4 -16M304 38l18 15M305 38l10 -21M307 37l17 14M308 39l10 -13M311 41l25 2M312 34l16 -20M314 34l23 9M317 36l6 -21M319 34l16 12M321 36l3 -15M322 31l18 3M325 37l8 -17M327 34l13 5M327 35l6 -14M330 29l23 5M331 31l7 -15M333 34l18 15M335 30l15 -19M336 31l15 8M339 33l16 -17M340 26l20 4M344 25l8 -13M344 31l21 5M346 27l11 -23M348 26l16 16M351 23l10 -12M352 22l12 12M353 28l5 -20M355 26l16 3M358 23l5 -25M359 24l18 17M361 18l4 -18M364 24l16 8M366 25l12 -20M367 17l22 12M369 22l12 -13M370 23l15 17M373 15l8 -17M375 16l13 12M377 15l10 -13M378 18l12 12M380 19l6 -15M381 19l21 4M384 17l6 -24M386 12l14 19M387 14l12 -17M390 18l18 18"/><path stroke="#4C8B6B" stroke-width="1.3" d="M0 11l19 -9M4 15l13 11M9 15l14 -14M11 16l3 14M15 18l9 -5M15 20l16 11M19 16l9 -8M21 21l7 11M27 18l18 -7M29 23l14 14M31 25l12 -4M34 23l10 9M37 26l16 -2M39 25l5 11M44 24l19 -4M46 29l10 7M51 30l10 -7M53 33l7 8M57 34l11 -3M58 29l17 13M61 34l16 -9M63 31l3 14M68 33l14 -3M70 40l4 11M74 35l12 -9M77 34l10 7M79 41l12 -3M81 40l7 8M87 43l13 -6M89 39l7 16M90 43l12 -3M96 43l13 10M97 46l20 -5M101 48l7 19M104 44l9 -6M106 48l4 10M109 45l14 -2M113 50l9 9M115 47l9 -7M118 52l12 10M122 46l10 -10M126 52l10 9M129 49l14 -8M129 51l9 9M132 48l12 -4M137 55l13 12M140 54l10 -6M142 57l15 12M147 57l11 -13M149 52l5 11M150 55l19 -10M154 56l8 11M158 55l12 -11M160 55l10 5M165 58l8 -9M166 57l15 13M170 55l8 -11M171 54l15 10M176 54l15 -6M179 55l15 13M180 61l10 -9M185 59l9 14M187 59l10 -8M190 60l8 14M192 56l9 -16M197 56l9 10M198 56l13 -6M202 57l7 10M204 55l8 -7M210 58l13 11M212 58l9 -5M214 58l19 5M218 59l10 -7M220 58l18 9M224 53l6 -10M226 53l12 16M230 59l14 -7M232 58l11 5M236 52l11 -5M238 52l14 4M243 56l5 -9M243 56l12 11M247 55l7 -12M250 57l17 4M254 50l10 -8M256 53l12 5M259 52l9 -7M261 50l9 6M265 53l4 -11M268 53l15 4M272 46l16 -13M275 52l16 13M278 50l9 -17M280 48l12 11M283 44l8 -13M287 48l15 3M290 41l17 -12M292 42l19 1M294 42l11 -13M297 44l16 5M303 39l4 -15M304 41l13 11M308 40l9 -11M309 37l15 11M314 33l8 -9M316 37l18 5M321 35l5 -12M324 32l12 2M326 36l4 -19M328 32l10 9M331 34l3 -13M334 31l17 11M338 31l4 -12M340 29l11 0M342 27l10 -14M347 28l18 3M349 27l6 -8M352 26l8 7M355 23l11 -15M359 25l15 12M363 19l3 -15M363 22l17 2M367 18l11 -10M369 18l11 5M373 20l8 -10M378 20l18 10M378 15l9 -19M383 16l18 10M387 15l7 -8M388 12l13 2"/><circle cx="-5" cy="20" r="4.6" fill="#C21A33"/><circle cx="-6.5" cy="18" r="1.1" fill="#FFC9D2"/><circle cx="5" cy="19" r="4.6" fill="#C21A33"/><circle cx="3.5" cy="18" r="1.1" fill="#FFC9D2"/><circle cx="0" cy="12" r="4.6" fill="#C21A33"/><circle cx="-1.5" cy="10" r="1.1" fill="#FFC9D2"/><circle cx="63" cy="42" r="4.6" fill="#C21A33"/><circle cx="61.5" cy="40" r="1.1" fill="#FFC9D2"/><circle cx="73" cy="41" r="4.6" fill="#C21A33"/><circle cx="71.5" cy="39" r="1.1" fill="#FFC9D2"/><circle cx="68" cy="34" r="4.6" fill="#C21A33"/><circle cx="66.5" cy="32" r="1.1" fill="#FFC9D2"/><circle cx="123" cy="46" r="4.6" fill="#C21A33"/><circle cx="121.5" cy="44" r="1.1" fill="#FFC9D2"/><circle cx="133" cy="45" r="4.6" fill="#C21A33"/><circle cx="131.5" cy="43" r="1.1" fill="#FFC9D2"/><circle cx="128" cy="38" r="4.6" fill="#C21A33"/><circle cx="126.5" cy="36" r="1.1" fill="#FFC9D2"/><circle cx="257" cy="60" r="4.6" fill="#C21A33"/><circle cx="255.5" cy="58" r="1.1" fill="#FFC9D2"/><circle cx="267" cy="59" r="4.6" fill="#C21A33"/><circle cx="265.5" cy="57" r="1.1" fill="#FFC9D2"/><circle cx="262" cy="52" r="4.6" fill="#C21A33"/><circle cx="260.5" cy="50" r="1.1" fill="#FFC9D2"/><circle cx="317" cy="31" r="4.6" fill="#C21A33"/><circle cx="315.5" cy="29" r="1.1" fill="#FFC9D2"/><circle cx="327" cy="30" r="4.6" fill="#C21A33"/><circle cx="325.5" cy="28" r="1.1" fill="#FFC9D2"/><circle cx="322" cy="23" r="4.6" fill="#C21A33"/><circle cx="320.5" cy="21" r="1.1" fill="#FFC9D2"/><g class="luz"><circle cx="22" cy="12" r="12" fill="url(#halo)"/><circle cx="22" cy="12" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="48" cy="37" r="12" fill="url(#halo)"/><circle cx="48" cy="37" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="92" cy="34" r="12" fill="url(#halo)"/><circle cx="92" cy="34" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="112" cy="56" r="12" fill="url(#halo)"/><circle cx="112" cy="56" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="152" cy="47" r="12" fill="url(#halo)"/><circle cx="152" cy="47" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="178" cy="67" r="12" fill="url(#halo)"/><circle cx="178" cy="67" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="212" cy="50" r="12" fill="url(#halo)"/><circle cx="212" cy="50" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="238" cy="64" r="12" fill="url(#halo)"/><circle cx="238" cy="64" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="284" cy="38" r="12" fill="url(#halo)"/><circle cx="284" cy="38" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="304" cy="49" r="12" fill="url(#halo)"/><circle cx="304" cy="49" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="346" cy="19" r="12" fill="url(#halo)"/><circle cx="346" cy="19" r="3" fill="#FFEFC4"/></g><g class="luz"><circle cx="370" cy="28" r="12" fill="url(#halo)"/><circle cx="370" cy="28" r="3" fill="#FFEFC4"/></g></g></defs>
+        <use href="#gl" x="0"/><use href="#gl" x="390"/><use href="#gl" x="780"/><use href="#gl" x="1170"/><use href="#gl" x="1560"/><use href="#gl" x="1950"/><use href="#gl" x="2340"/><use href="#gl" x="2730"/><use href="#gl" x="3120"/>
+      </svg>
       <div class="wrap">
-        <img class="logo fade d1" src="logo.png" width="600" height="600"
-             alt="Loura Coiffeur Beauty Concept — monograma L com tesoura" fetchpriority="high">
+        <div class="enfeites">
+          <div class="bola b-verm" aria-hidden="true"><span class="fio"></span><span class="tampa"></span><span class="esfera"></span></div>
+          <div class="bola b-ouro" aria-hidden="true"><span class="fio"></span><span class="tampa"></span><span class="esfera"></span></div>
+          <div class="bola b-logo">
+            <span class="fio"></span><span class="tampa"></span>
+            <span class="esfera"><img src="logo.png" width="600" height="600" alt="Loura Coiffeur Beauty Concept" fetchpriority="high"></span>
+          </div>
+        </div>
 
-        <span class="selo fade d2">Condições exclusivas</span>
-
-        <h1 class="fade d3">
-          <span class="bf">Black Friday</span>
-          <span class="marca">Loura Coiffeur</span>
-        </h1>
-
-        <div class="linha fade d3" aria-hidden="true"></div>
-
-        <p class="sub fade d4">
-          Condições especiais de Black Friday, liberadas <strong>só para quem chama no nosso WhatsApp</strong>.
-          Garanta seu horário enquanto há vagas.
-        </p>
-
-        <div class="fade d5">
+        <div class="texto">
+          <p class="selo">Agenda de Natal e Ano-Novo</p>
+          <h1>Seu cabelo pronto para o Natal e o Ano-Novo</h1>
+          <p class="sub">
+            Fim de ano é época de agenda cheia no salão.
+            <strong>Chame no WhatsApp</strong> e garanta seu horário antes das festas.
+          </p>
           <a class="btn pulse js-wa" id="cta-principal" href="https://wa.me/" target="_blank" rel="noopener">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-            <span>Clique aqui para receber as promoções</span>
+            <svg aria-hidden="true"><use href="#wa"/></svg>
+            <span><b>Garantir meu horário agora!</b>Antes que a agenda das festas lote</span>
           </a>
           <p class="micro">Atendimento direto pelo WhatsApp · Vagas limitadas</p>
         </div>
@@ -310,31 +356,16 @@
     <!-- ===================== ABAIXO DA DOBRA ===================== -->
     <section class="bloco">
       <div class="wrap">
-
-        <!-- ============================================================
-             >>> OFERTAS (opcional) — só use se tiver ofertas REAIS e confirmadas.
-             Para ativar: apague as linhas "<!- -" e "- ->" ao redor da lista
-             e troque os 3 textos. Não publique preço que o salão não confirmou.
-             ============================================================ -->
-        <!--
-        <h2>Ofertas da Black Friday</h2>
-        <ul class="ofertas">
-          <li>[OFERTA 1 — ex.: Escova + hidratação por R$ XX]</li>
-          <li>[OFERTA 2]</li>
-          <li>[OFERTA 3]</li>
-        </ul>
-        -->
-
-        <h2>Como funciona</h2>
+        <h2>Seu horário de festa em três passos</h2>
         <ol class="passos">
-          <li><span>1</span>Toque no botão abaixo e o WhatsApp do salão abre na hora.</li>
-          <li><span>2</span>Envie a mensagem que já vai pronta.</li>
-          <li><span>3</span>Receba as condições exclusivas e escolha seu horário.</li>
+          <li><span class="num" aria-hidden="true">1</span><div><strong>Toque no botão</strong>O WhatsApp do salão abre na hora.</div></li>
+          <li><span class="num" aria-hidden="true">2</span><div><strong>Envie a mensagem</strong>Ela já vai escrita para você.</div></li>
+          <li><span class="num" aria-hidden="true">3</span><div><strong>Escolha seu horário</strong>Combine o dia e o serviço direto com o salão.</div></li>
         </ol>
 
         <a class="btn js-wa" id="cta-secundario" href="https://wa.me/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-          <span>Clique aqui para receber as promoções</span>
+          <svg aria-hidden="true"><use href="#wa"/></svg>
+          <span><b>Garantir meu horário agora!</b>Antes que a agenda das festas lote</span>
         </a>
         <p class="micro">Atendimento direto pelo WhatsApp · Vagas limitadas</p>
       </div>
@@ -343,6 +374,7 @@
 
   <footer>
     <div class="wrap">
+      <p class="festas">Boas festas!</p>
       <span class="nome">Loura Coiffeur Beauty Concept</span>
       <span id="rodape-ig"></span><span id="rodape-sep"> · </span><span id="rodape-cidade"></span>
     </div>
@@ -351,8 +383,8 @@
   <!-- Botão fixo no rodapé (aparece no celular quando o botão principal sai da tela) -->
   <div class="sticky" id="sticky" aria-hidden="true">
     <a class="btn js-wa" id="cta-fixo" href="https://wa.me/" target="_blank" rel="noopener" tabindex="-1">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-      <span>Receber as promoções</span>
+      <svg aria-hidden="true"><use href="#wa"/></svg>
+      <span><b>Garantir meu horário agora!</b>Antes que a agenda das festas lote</span>
     </a>
   </div>
 
@@ -372,7 +404,7 @@
       cidade: "",
 
       // Mensagem que já vai escrita no WhatsApp.
-      mensagem: "Olá! Vim pelo Instagram e quero receber as promoções da Black Friday da Loura Coiffeur 💗",
+      mensagem: "Olá! Vim pelo Instagram e quero agendar meu horário para as festas de fim de ano na Loura Coiffeur 🎄",
 
       // true = acrescenta no fim da mensagem a origem do anúncio (utm_campaign/utm_content),
       // útil para o salão saber de qual anúncio a cliente veio. false = mensagem limpa.
@@ -389,7 +421,7 @@
       var numero = String(CONFIG.whatsapp).replace(/\D/g, "");
       var numeroOk = !PLACEHOLDER.test(CONFIG.whatsapp) && numero.length >= 12;
 
-      /* --- UTMs recebidas na URL da página (ex.: ?utm_source=instagram&utm_campaign=bf) --- */
+      /* --- UTMs recebidas na URL da página (ex.: ?utm_source=instagram&utm_campaign=natal) --- */
       var qs = new URLSearchParams(location.search);
       var CHAVES = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "fbclid"];
       var utms = {};
@@ -408,7 +440,7 @@
         a.href = link;
         a.addEventListener("click", function () {
           if (CONFIG.pixelAtivo && typeof window.fbq === "function") {
-            var dados = { content_name: "Black Friday Loura Coiffeur", content_category: "WhatsApp", botao: a.id };
+            var dados = { content_name: "Natal Loura Coiffeur", content_category: "WhatsApp", botao: a.id };
             Object.keys(utms).forEach(function (k) { dados[k] = utms[k]; });
             window.fbq("track", CONFIG.pixelEvento, dados);
           }
